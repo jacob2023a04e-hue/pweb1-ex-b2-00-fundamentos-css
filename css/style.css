@@ -44,7 +44,7 @@ h1 {
 .cartao {
   /* TODO: padding, border e margin */
   padding: 30%;
-    border: 0cap;
+    border: 1px solid #ccc;
     margin: 13%;
 }
 
