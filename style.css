@@ -1,0 +1,20 @@
+body {
+    background-color: aqua;
+}
+#topo {
+    color: blue;
+}
+.btn {
+    color: blueviolet;
+}
+h1 {
+    text-align: center;
+}
+.cargo {
+    font-style: bold;
+}
+.cartao {
+    padding: 30%;
+    border: 0cap;
+    margin: 0;
+}
